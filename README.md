@@ -7,4 +7,4 @@ Como Lucho y Gonza subo una foto con mi mascota, mi mascota la pelota que me sig
 
 --------------------------------------------------
 
-!(./img/foto.png)
+![subo la foto](./img/foto.png)
